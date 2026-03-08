@@ -1,0 +1,46 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "tasas de binance",
+      "modelConfiguration": {
+        "fallbackIntentSensitivity": {
+          "level": "LOW"
+        }
+      },
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "GetUSDTToVESIntent",
+          "slots": [],
+          "samples": [
+            "dime la tasa de cambio binance",
+            "cuál es la tasa binance",
+            "cuál es la tasa del dólar binance",
+            "a cómo está el dólar en binance",
+            "cuánto es la tasa de cambio binance hoy",
+            "cuánto vale un usdt",
+            "precio del dólar binance",
+            "tasa del u. s. d. t.",
+            "a cómo está el usdt"
+          ]
+        }
+      ],
+      "types": []
+    }
+  }
+}
